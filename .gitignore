@@ -1,0 +1,96 @@
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript build
+dist/
+build/
+*.tsbuildinfo
+
+# Temporary local files
+tmp/
+temp/
+*.tmp
+*.log
+
+# dotenv
+.env
+.env.*
+!.env.example
+
+# VSCode settings that should not be commited
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ============================================================
+# PRISMA
+# ============================================================
+
+# Generated Prisma client
+prisma/generated/
+# SQLite fallback
+prisma/*.db
+prisma/*.db-journal
+
+# ============================================================
+# DOCKER
+# ============================================================
+
+docker-compose.override.yml
+docker-data/
+docker/*/data/
+*.pid
+
+# ============================================================
+# OPERATING SYSTEM TRASH
+# ============================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============================================================
+# EDITORS / IDEs
+# ============================================================
+
+# JetBrains
+.idea/
+*.iml
+
+# ============================================================
+# TEST / COVERAGE
+# ============================================================
+
+coverage/
+.nyc_output/
+
+# Jest cache
+.jest/
+
+# ============================================================
+# PROJECT-SPECIFIC (DRKAN LOBBY)
+# ============================================================
+
+# Local MongoDB volume
+mongodb_data/
+data/
+
+# Logs gerados pelo servidor
+logs/
+*.log
+
+# Build cache do ts-node-dev
+.ts-node-dev.json
